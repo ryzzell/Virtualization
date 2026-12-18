@@ -1,0 +1,11 @@
+# секрети та локальні файли
+*.env
+!*.env.example
+*.pem
+*.key
+.venv/
+.vagrant/
+__pycache__/
+*.pyc
+~$*
+*.pdf
