@@ -10,6 +10,8 @@
 
 Образ у Docker Hub: https://hub.docker.com/r/14122005/ubuntu-lighttpd
 
+Образ 1.1 також опубліковано в приватному AWS ECR (репозиторій `lab3-andrii-ubuntu-lighttpd`), завантажено за URI, digest збігається; після перевірки репозиторій видалено.
+
 ```
 docker build -t 14122005/ubuntu-lighttpd:1.0 .
 docker run -d -p 8080:80 --name andrii-web 14122005/ubuntu-lighttpd:1.0
